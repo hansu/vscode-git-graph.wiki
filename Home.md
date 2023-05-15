@@ -4,7 +4,6 @@
 
 View a Git Graph of your repository, and easily perform Git actions from the graph. Configurable to look the way you want!
 
-If you have any questions about Git Graph, please chat with us on [Discord](https://discord.gg/ZRRDYzt)!
 
 General Information:
 * [Readme](https://github.com/hansu/vscode-git-graph/blob/master/README.md)
