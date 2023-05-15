@@ -1,12 +1,5 @@
 ## Support Resources
 
-We're on Discord! Between the various Discord channels, you can:
-* Ask questions you have about Git Graph.
-* Keep up-to-date with the latest features being released.
-* Float and collaborate on ideas for new features.
-
-[![Join the Discord Server](https://img.shields.io/badge/Discord-Join%20the%20Discord%20Server-brightgreen.svg?logo=discord)](https://discord.gg/ZRRDYzt)
-
 ### Raise an Issue on GitHub
 
 * [Bug](https://github.com/hansu/vscode-git-graph/issues/new?assignees=hansu&labels=bug&template=bug-report.md&title=): Raise a bug you've found to help us improve.
