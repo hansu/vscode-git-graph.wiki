@@ -147,6 +147,12 @@ Specifies the date type to be displayed in the "Date" column on the Git Graph Vi
     * `Author Date`: Use the author date of a commit.
     * `Commit Date`: Use the committer date of a commit.
 
+### Sticky Header
+Keeps the header visible when the view is scrolled.
+* Setting: `git-graph.stickyHeader`
+* Default: `true`
+* Type: boolean
+
 ### Default Column Visibility
 An object specifying the default visibility of the Date, Author & Commit columns. Each columns visibility is defined by a boolean, such that `true` => visible, and `false` => hidden.
 * Setting: `git-graph.defaultColumnVisibility`
